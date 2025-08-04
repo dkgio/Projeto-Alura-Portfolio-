@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    justify-content: space-between;
+    background-color: black;
+    color: #fefefe;
+}
+
+header {
+    margin: 70px 10%;
+    gap: 50px;
+    display: flex;
+    align-items: center;
+}
+
+header a {
+    text-decoration: none;
+    color: rgb(152, 2, 132);
+    font-size: 1.25rem;
+    font-family: "Montserrat", sans-serif;
+}
+
+header a:hover {
+    cursor: pointer;
+    color: #fefefe;
+    transition: 0.3s;
+}
+
+.about2 {
+    margin-bottom: 60px;
+} 
+
+.conteudo_principal {
+    margin: 0 10%;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    gap: 82px;
+}
+
+.corpo_conteudo {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    text-align: justify;
+}
+
+.corpo_conteudo h1 {
+    font-size: 2.25rem;
+    font-family: "Krona One", sans-serif;
+    font-weight: 400;
+}
+
+strong {
+    color: rgb(152, 2, 132);
+}
+
+p {
+    font-family: "Montserrat", sans-serif; 
+    font-size: 1.25rem;
+}
+
+.acesse {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+.acesse h2 {
+    font-family: "Krona One", sans-serif;
+    font-size: 1.25rem;
+}
+
+.botao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 0, 0);
+    border:solid 2px rgb(152, 2, 132);
+    border-radius: 20px;
+    width: 50%;
+    color: #fefefe;
+    font-family: "Montserrat", sans-serif; 
+    text-decoration: none;
+    gap: 15px;
+    padding: 10px 0;
+    font-size: 1.56rem;
+    font-weight: 600;
+}
+
+.botao:hover {
+    background-color: rgb(152, 2, 132) ;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 2px solid #fefefe
+}
+
+.minha_foto {
+    width: 40%;
+    border-radius: 50%;
+    border: 2px solid rgb(152, 2, 132);
+    margin-bottom: 100px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(152, 2, 132);
+    height: 64px;
+}
+
+h3 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 300;
+}
+
+@media (max-width: 1200px){
+    .conteudo_principal {
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+
+    .minha_foto {
+        margin-bottom: 15px;
+        width: 300px;
+    }
+
+    header {
+        margin: 50px 5%;
+        justify-content: center;
+    }
+
+    .corpo_conteudo{
+        width: auto;
+    }
+}
+
+@media (max-width:480px) {
+    .botao {
+        width: 200px;
+    }
+}
